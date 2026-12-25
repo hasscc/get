@@ -28,6 +28,10 @@ case $DOMAIN in
         [ -z "$REPO_PATH" ] && REPO_PATH="AlexxIT/SonoffLAN"
         [ -z "$ARCHIVE_TAG" ] && ARCHIVE_TAG="master"
         ;;
+    house3d)
+        [ -z "$REPO_PATH" ] && REPO_PATH="hasscc/house3d"
+        [ -z "$ARCHIVE_TAG" ] && ARCHIVE_TAG="latest"
+        ;;
     tianqi)
         [ -z "$REPO_PATH" ] && REPO_PATH="hasscc/tianqi"
         [ -z "$ARCHIVE_TAG" ] && ARCHIVE_TAG="main"
